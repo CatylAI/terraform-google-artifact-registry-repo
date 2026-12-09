@@ -2,7 +2,7 @@
 # protection, and nobody granted pull or push.
 # A consumer sources the module by tag:
 #   source  = "CatylAI/artifact-registry-repo/google"
-#   version = "0.1.0"
+#   version = "0.2.0"
 module "images" {
   source = "../.."
 
